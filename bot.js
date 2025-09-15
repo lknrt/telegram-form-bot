@@ -7,7 +7,7 @@ const PDFDocument = require("pdfkit");
 const questions = require("./questions");
 
 const bot = new Telegraf(process.env.BOT_TOKEN);
-const ADMIN_ID = 733046567;
+const ADMIN_ID = 853920512;
 
 const SAVE_PATH = "./answers.json";
 const FONT_FILE = path.join(__dirname, "Montserrat-Regular.ttf");
